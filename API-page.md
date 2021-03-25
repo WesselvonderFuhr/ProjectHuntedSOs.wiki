@@ -1,5 +1,4 @@
-# API
-URL: http://apihuntedsos.herokuapp.com/
+# URL: http://apihuntedsos.herokuapp.com/
 
 ## /player
 **POST /**  
