@@ -1,0 +1,78 @@
+# API
+URL: http://apihuntedsos.herokuapp.com/
+
+## /player
+**POST /**  
+Maakt een nieuwe player aan en geef die een naam, rol, arrested, en een locatie. Deze mee sturen in de body.  
+Voorbeeld body JSON:  
+```json
+{
+    "name": "Jan",
+    "role": "Boef",
+    "Arrested": true,
+    "location": {
+        "latitude": 51.0,
+	"longitude": 5.0
+    }
+}
+```  
+**PUT /location/:id**  
+Verandert de locatie van de speler met het opgegeven ID in de url naar de nieuwe locatie. Nieuwe locatie wordt in de body meegegeven.  
+Voorbeeld body JSON:
+```json
+{
+    "location": 
+    {
+        "latitude": 51.0,
+        "longitude": 5.0
+    }
+}
+```
+
+**GET /**  
+Returnt alle spelers in JSON
+  
+**GET /distances/:id**  
+Returnt alle afstanden van de speler met het opgegeven ID tot de overige spelers. ID wordt in de URL meegegeven.
+
+## /jail
+**POST /**  
+Maakt een nieuwe gevangenis aan op de locatie die meegegeven is in de body.  
+Voorbeeld body JSON:
+```json
+{
+    "location": 
+    {
+        "latitude": 51.0,
+        "longitude": 5.0
+    }
+}
+```  
+
+**PUT /:id**  
+Verandert de locatie van de gevangenis met het meegegeven ID in de url naar de nieuwe locatie.
+Voorbeeld body JSON:
+```json
+{
+    "location": 
+    {
+        "latitude": 51.0,
+        "longitude": 5.0
+    }
+}
+```  
+
+**GET /**  
+Returnt alle jilla's
+
+## /loot
+**POST /**  
+Maakt een nieuwe loot aan en geef die een naam dmv die te sturen in de body.
+Voorbeeld body JSON:  
+```json
+{
+    "name": "Ketting"
+}
+```  
+**GET/**  
+Returnt alle loot
