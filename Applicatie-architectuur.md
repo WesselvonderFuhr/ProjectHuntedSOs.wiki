@@ -5,7 +5,7 @@
 ## Uitleg
 
 ### Activities en fragments
-Activity is de main controller, fragments zijn children daarvan.
+Structuur is standaard: activity is de main controller, fragments zijn child controllers daarvan.
 
 ### RepeatingTaskService
 Code region is te vinden in `ThievesActivity` en `PoliceActivity`. Op dit moment disabled voor `PoliceActivity`: als je die nodig hebt, dan moet de functie _doBindService();_ aangeroepen worden in de onCreate.
