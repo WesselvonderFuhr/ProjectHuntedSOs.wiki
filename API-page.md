@@ -1,5 +1,8 @@
 # http://apihuntedsos.herokuapp.com/
 
+### https://www.npmjs.com/package/geolib  
+^^Hier kunnen nog wat handige geolib functies staan zoals GetClosestDistance en die ene waarbij je kompas richting enzo krijgt. Is super vet allemaal
+
 ## /player
 **POST /**  
 Maakt een nieuwe player aan en geef die een naam, rol, arrested, en een locatie. Deze mee sturen in de body.  
