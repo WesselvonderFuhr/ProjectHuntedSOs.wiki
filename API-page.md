@@ -8,7 +8,7 @@ Voorbeeld body JSON:
 {
     "name": "Jan",
     "role": "Boef",
-    "Arrested": true,
+    "arrested": true,
     "location": {
         "latitude": 51.0,
 	"longitude": 5.0
