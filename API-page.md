@@ -8,6 +8,7 @@ Clone de repo en check die development-API branch.
 Run de volgende commands in de terminal:  
    - npm install  
    - npm run nodemon  
+  
 Als het goed is draait je API nu lokaal op http://localhost:3000
 
 ## /player
