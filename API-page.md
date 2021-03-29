@@ -20,10 +20,6 @@ Voorbeeld body JSON:
     "name": "Jan",
     "role": "Boef",
     "arrested": true,
-    "location": {
-        "latitude": 51.0,
-	"longitude": 5.0
-    }
 }
 ```  
 **PUT /location/:id**  
