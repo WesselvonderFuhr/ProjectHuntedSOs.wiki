@@ -19,7 +19,7 @@ Voorbeeld body JSON:
 {
     "name": "Jan",
     "role": "Boef",
-    "arrested": true,
+    "arrested": true
 }
 ```  
 **PUT /location/:id**  
