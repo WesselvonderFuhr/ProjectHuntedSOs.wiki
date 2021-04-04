@@ -16,7 +16,16 @@ Default tekst
 Default tekst
 
 ### Buit stelen
-Default tekst
+**Opdracht**: Steel een bestaande schat.
+**Scenario**: Je hebt een QR-code van een schat gevonden, en boef wil je deze stelen om zo het spel uiteindelijk te kunnen winnen.
+**Voorbereiding**: Zet het _id van een bestaande Loot om in een QR-code.
+
+**Opdracht**: Steel een onbestaande schat.
+**Scenario**: Je hebt een QR-code gevonden waarvan je denkt dat het een schat is, en boef wil je schatten stelen. Je probeert deze te stelen.
+**Voorbereiding**: Zet een onbestaand _id van Loot om in een QR-code.
+
+**Opdracht**: Stop met stelen.
+**Scenario**: Je wilt gaan stelen, maar halverwege iets anders doen. Stop met stelen na het opstarten hiervan.
 
 # Website
 ## Beheerder
