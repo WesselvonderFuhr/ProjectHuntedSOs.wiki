@@ -24,9 +24,6 @@ Default tekst
 **Scenario**: Je hebt een QR-code gevonden waarvan je denkt dat het een schat is, en als boef wil je schatten stelen. Je probeert deze te stelen.<br />
 **Voorbereiding**: Zet een onbestaand _id van Loot om in een QR-code.<br />
 
-**Opdracht**: Stop met stelen.<br />
-**Scenario**: Je wilt gaan stelen, maar halverwege bedenk je om iets anders doen. Stop met stelen na het opstarten hiervan.<br />
-
 # Website
 ## Beheerder
 ### Buit toevoegen
