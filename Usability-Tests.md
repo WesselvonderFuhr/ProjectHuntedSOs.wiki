@@ -7,10 +7,15 @@ Jump to:
 
 ## Agenten
 ### Boeven vinden
-Default tekst
+**Opdracht**: Vind een boef.<br />
+**Scenario**: Je bent een agent en je wilt een boef vinden om te vangen. Vind de boef.<br />
+**Voorbereiding**: Voeg een boef toe met als locatie die buiten de vangafstand van de agent zit.<br />
 
 ### Boeven vangen
-Default tekst
+**Opdracht**: Vang een boef.<br />
+**Scenario**: Je bent een agent en je staat naast een boef. Vang de boef met de app.<br />
+**Voorbereiding**: Voeg een boef toe met als locatie die binnen de vangafstand van de agent zit.<br />
+
 ## Boeven
 ### Gearresteerd zijn
 **Opdracht**: Controleer of acties uit te voeren zijn terwijl je gearresteerd bent<br />
