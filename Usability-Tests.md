@@ -29,7 +29,16 @@ Default tekst
 # Website
 ## Beheerder
 ### Buit toevoegen
-Default tekst
+**Opdracht**: Voeg buit toe, en bevestig dat deze is toegevoegd.<br />
+**Scenario**: Je bent als beheerder het spel aan het opzetten, en bent de verschillende buit aan het toevoegen aan het spel.<br />
+**Voorbereiding**: <br />
+
+**Opdracht**: Voeg buit toe met al bestaande naam, en bevestig dat deze is toegevoegd onder een andere QR code.<br />
+**Scenario**: Je bent als beheerder het spel aan het opzetten, en bent de verschillende buit aan het toevoegen aan het spel.<br />
+**Voorbereiding**: <br />
+
 
 ### Gevangenis instellen
-Default tekst
+**Opdracht**: Stel de gevangenis in, en bevestig dat deze aangepast is.<br />
+**Scenario**: Je bent als beheerder het spel aan het opzetten, en bent de gevangenis aan het instellen.<br />
+**Voorbereiding**: Kijk naar de initiële waarde van de gevangenis voordat je hem aanpast.<br />
