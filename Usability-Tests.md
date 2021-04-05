@@ -13,7 +13,9 @@ Default tekst
 Default tekst
 ## Boeven
 ### Gearresteerd zijn
-Default tekst
+**Opdracht**: Controleer of acties uit te voeren zijn terwijl je gearresteerd bent<br />
+**Scenario**: Als boef ben je gearresteerd, dit is nu zichtbaar op je scherm. Ook is het niet meer mogelijk om te navigeren naar de pagina “buit stelen”.<br />
+**Voorbereiding**: Zet “Arrested” property op true van de geteste user.<br />
 
 ### Buit stelen
 **Opdracht**: Steel een bestaande schat.<br />
