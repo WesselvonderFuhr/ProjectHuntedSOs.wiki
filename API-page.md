@@ -81,3 +81,26 @@ Voorbeeld body JSON:
 ```  
 **GET/**  
 Returnt alle loot
+
+## /accesscode
+**POST /**  
+Maakt een of meerdere nieuwe accesscode(s) aan en geeft die een rol dmv die te sturen in de body.  
+Voorbeeld body JSON:  
+```json
+{
+    "amount": 5,
+    "role": "Boef"
+}
+```  
+
+**GET/**  
+Returnt alle codes  
+
+**GET/assign/:id**  
+Assignt de code (id in param) naar de user die meegegeven is in de body.  
+Voorbeeld body JSON:  
+```json
+{
+    "playerId": "606c2cdc5bfb7ad424368bf2"
+}
+```  
