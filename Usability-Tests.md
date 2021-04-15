@@ -48,7 +48,7 @@ Jump to:
 **Scenario**: Je bent als beheerder het spel aan het opzetten, en bent de gevangenis aan het instellen.<br />
 **Voorbereiding**: Kijk naar de initiële waarde van de gevangenis voordat je hem aanpast.<br />
 
-### Gevangenis instellen
+### Spelers buiten speelgebied
 **Opdracht**: Bekijk welke spelers buiten het speelgebied zijn.<br />
 **Scenario**: Je bent als beheerder het spel aan het begeleiden, je wilt kijken welke spelers op dit moment buiten het speelgebied zijn.<br />
 **Voorbereiding**: <br />
