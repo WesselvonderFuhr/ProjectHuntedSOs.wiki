@@ -9,6 +9,3 @@
 ![Design app sprint 1](https://i.imgur.com/QOChrjd.png)
 **Website design**
 ![Design website sprint 1](https://i.imgur.com/jmu1Ikf.png)
-
-## Login flow
-![Flow login applicatie](https://i.imgur.com/5vFXFbX.png)
