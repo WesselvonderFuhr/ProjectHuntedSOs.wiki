@@ -52,3 +52,8 @@ Jump to:
 **Opdracht**: Bekijk welke spelers buiten het speelgebied zijn.<br />
 **Scenario**: Je bent als beheerder het spel aan het begeleiden, je wilt kijken welke spelers op dit moment buiten het speelgebied zijn.<br />
 **Voorbereiding**: <br />
+
+### Speelgebied instellen
+**Opdracht**: Stel het speelgebied in, en bevestig dat deze aangepast is.<br />
+**Scenario**: Je bent als beheerder het spel aan het opzetten, en je bent het speelgebied aan het instellen.<br />
+**Voorbereiding**: <br />
