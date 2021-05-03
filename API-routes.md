@@ -3,7 +3,7 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 # Administrator
 ## Authenticatie
 **URL**: /game/authenticate
-**Method**: POST
+/n**Method**: POST
 **Params**: Name, Code
 **Body**:
 **Description**: Door met een unieke naam en code in te loggen krijgt de administrator een JWT die als bearer authentication gebruikt zal worden.
