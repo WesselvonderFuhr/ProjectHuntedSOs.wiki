@@ -1,7 +1,7 @@
 Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/API-routes#Administrator) - [Speler](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/API-routes#Speler)
 
 # Administrator
-## Authenticatie
+### Authenticatie
 **URL**: /game/authenticate
 
 **Method**: POST
