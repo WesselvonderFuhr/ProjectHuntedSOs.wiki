@@ -1,4 +1,4 @@
-#General
+# General
 Om de API te kunnen gebruiken moet men eerst authenticeren als Administrator of Speler. Hierbij krijgt men een JSON Web Token terug, die gedurende het spel altijd gebruikt zal worden om de gebruiker te authorizeren.
 
 Stuur dus bij elk request, met uitzondering van /authenticate calls, deze JWT mee als Bearer authenticatie token.
