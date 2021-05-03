@@ -55,6 +55,29 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 
 **Description**: Buit verwijderen.
 
+### Accesscode (Create)
+**URL**: /accesscode
+
+**Method**: POST
+
+**Body**: ```{"amount": X, "role": "role"}```
+
+**Description**: Toegangscode genereren voor de spelers. Role is "Boef" of "Agent".
+
+### Accesscode (Read)
+**URL**: /accesscode
+
+**Method**: GET
+
+**Description**: Toegangscodes inzien.
+
+### Accesscode (Delete)
+**URL**: /accesscode:id
+
+**Method**: DELETE
+
+**Description**: Toegangscode verwijderen.
+
 # Speler
 ### Authenticatie
 **URL**: /accesscode/authenticate
