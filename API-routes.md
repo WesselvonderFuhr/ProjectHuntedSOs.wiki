@@ -3,6 +3,8 @@ Om de API te kunnen gebruiken moet men eerst authenticeren als Administrator of 
 
 Stuur dus bij elk request, met uitzondering van /authenticate calls, deze JWT mee als Bearer authenticatie token.
 
+Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/API-routes#Administrator) - [Speler](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/API-routes#Speler)
+
 ### Game (Read)
 **URL**: /game
 
@@ -18,8 +20,6 @@ Stuur dus bij elk request, met uitzondering van /authenticate calls, deze JWT me
 **Body**: TODO
 
 **Description**: Game toevoegen.
-
-Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/API-routes#Administrator) - [Speler](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/API-routes#Speler)
 
 ## Administrator
 ### Authenticatie
