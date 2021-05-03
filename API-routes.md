@@ -72,11 +72,25 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 **Description**: Toegangscodes inzien.
 
 ### Accesscode (Delete)
-**URL**: /accesscode:id
+**URL**: /accesscode/:id
 
 **Method**: DELETE
 
 **Description**: Toegangscode verwijderen.
+
+### Players
+**URL**: /player
+
+**Method**: GET
+
+**Description**: Spelers inzien.
+
+### Player
+**URL**: /player/:id
+
+**Method**: GET
+
+**Description**: Speler inzien.
 
 # Speler
 ### Authenticatie
@@ -87,6 +101,58 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 **Params**: Name, Code
 
 **Description**: Door met een unieke naam en code in te loggen krijgt de speler een JWT die als bearer authentication gebruikt zal worden.
+
+### Player
+**URL**: /player
+
+**Method**: GET
+
+**Description**: Speler inzien.
+
+### Location
+**URL**: /player/location
+
+**Method**: PUT
+
+**Body**: ```{"location":
+	{
+		"latitude": X,
+		"longitude": Y
+	}}```
+
+**Description**: Locatie van de speler aanpassen.
+
+### Playfield
+**URL**: /player/outofbounds
+
+**Method**: GET
+
+**Returns**: True or false.
+
+**Description**: Inzien of speler buiten het speelgebied is.
+
+### Arrestable thieves
+**URL**: /player/arrestableThieves/:distance
+
+**Method**: GET
+
+**Returns**: [player_id]
+
+**Description**: Inzien of er boeven in de buurt zijn.
+
+### Arrest thief
+**URL**: /player/arrest/:thief_id
+
+**Method**: PUT
+
+**Description**: Boef als gearresteerd door de speler toevoegen.
+
+### Steal loot
+**URL**: /player/stolen/:loot_id
+
+**Method**: PUT
+
+**Description**: Buit als gestolen door de speler toevoegen.
 
 ### Jail
 **URL**: /jail
