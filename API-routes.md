@@ -33,6 +33,13 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 
 **Description**: Door met een unieke naam en code in te loggen krijgt de administrator een JWT die als bearer authentication gebruikt zal worden.
 
+### Game
+**URL**: /game
+
+**Method**: GET
+
+**Description**: Game inzien.
+
 ### Playfield
 **URL**: /game/playfield
 
@@ -176,6 +183,13 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 **Method**: PUT
 
 **Description**: Buit als gestolen door de speler toevoegen.
+
+### Game
+**URL**: /game
+
+**Method**: GET
+
+**Description**: Game inzien.
 
 ### Jail
 **URL**: /jail
