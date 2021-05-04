@@ -30,3 +30,16 @@ De JWT token wordt bij inloggen opgeslagen in localStorage. De `AuthInterceptor`
 Om de JWT token op te halen wordt de `AuthService` uit `services/auth` gebruikt, voeg deze toe in de constructor van je component. Om te kijken of de token bestaat/de gebruiker ingelogd is, kan de methode `authService.isLoggedIn()` gebruikt worden.
 
 Om de token op te halen, wordt `authService.getToken()` gebruikt.
+
+### Een service gebruiken in een component
+
+Om een service te injecten in een component wordt deze geïmporteerd in het component en geïnjecteerd in de constructor.
+
+```
+import { AuthService } from '../../services/auth/auth.service';
+
+constructor(public authService: AuthService) {
+
+}
+
+```
