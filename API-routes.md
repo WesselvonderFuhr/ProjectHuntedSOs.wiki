@@ -17,7 +17,9 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 
 **Method**: POST
 
-**Body**: TODO
+**Body**: ```{
+    "name": "Karel"
+}```
 
 **Description**: Game toevoegen.
 
