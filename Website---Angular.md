@@ -8,12 +8,14 @@ Laatste versie van de website op branch development-WEBSITE beschikbaar op
 
 ### In app-routing.module.ts
 
-`const routes: Routes = [
-  { path : 'setup', component: SetupComponent, canActivate: [AuthGuard] },
-  { path : 'game', component: GameComponent, canActivate: [AuthGuard] },
-  { path : 'login', component: LoginComponent },
-  { path: '',   redirectTo: '/login', pathMatch: 'full' }
-];` 
+```
+const routes: Routes = [  
+  { path : 'setup', component: SetupComponent, canActivate: [AuthGuard] },  
+  { path : 'game', component: GameComponent, canActivate: [AuthGuard] },  
+  { path : 'login', component: LoginComponent },  
+  { path: '',   redirectTo: '/login', pathMatch: 'full' }  
+];
+```
 
 Route toevoegen, verwijzen naar component, en `canActivate: [AuthGuard]` attribuut toevoegen op routes waar de admin ingelogd voor moet zijn.'
 
