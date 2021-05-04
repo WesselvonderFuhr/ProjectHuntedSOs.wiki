@@ -23,7 +23,7 @@ Route toevoegen, verwijzen naar component, en `canActivate: [AuthGuard]` attribu
 
 ### JWT token gebruiken in requests
 
-De JWT token wordt bij inloggen opgeslagen in localStorage. De `AuthInterceptor` in `helpers/authconfig.interceptor.ts` voegt de token automatisch toe als Bearertoken op elke `HttpRequest`. Nieuwe en bestaande services kunnen dus aangeroepen worden zonder handmatig de JWT token toe te voegen.
+De JWT token wordt bij inloggen opgeslagen in localStorage. De `AuthInterceptor` in `helpers/authconfig.interceptor.ts` voegt de token automatisch toe als Bearertoken op elke `HttpRequest`. Nieuwe en bestaande services kunnen dus calls maken worden zonder handmatig de JWT token toe te voegen.
 
 ### JWT token ophalen
 
