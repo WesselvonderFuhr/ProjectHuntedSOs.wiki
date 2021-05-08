@@ -16,12 +16,6 @@ Jump to:
 **Scenario**: De speler wil meedoen met het spel na het ontvangen van een code. Deze voert de speler in en zal dan als politie/boef mee kunnen spelen.<br />
 **Voorbereiding**: Beheerder heeft een code gestuurd.<br />
 
-### Speelgebied
-**Opdracht**: Blijf binnen het speelgebied.<br />
-**Scenario**: De speler is ingelogd als boef of politieagent en er is door de spelleider een speelgebied ingesteld.<br />
-Wanneer de speler buiten het speelgebied loopt, zal een waarschuwing op de telefoon afgaan en zal de speler terugkeren.<br />
-**Voorbereiding**: De beheerder is ingelogd.<br />
-
 ## Agenten
 ### Boeven vinden
 **Opdracht**: Vind een boef.<br />
