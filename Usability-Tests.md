@@ -1,6 +1,6 @@
 Jump to: [Applicatie](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/Usability-Tests#applicatie) - [Website](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/Usability-Tests#website)
 
-# Applicatie
+# Android applicatie
 Jump to:
 [General](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/Usability-Tests#general) - [Agenten](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/Usability-Tests#agenten) - [Boeven](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/Usability-Tests#boeven)
 ## General
