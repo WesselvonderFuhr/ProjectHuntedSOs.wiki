@@ -77,3 +77,4 @@ Jump to:
 **Opdracht**: Blijf binnen het speelgebied.<br />
 **Scenario**: De speler is ingelogd als boef of politieagent en er is door de spelleider een speelgebied ingesteld.<br />
 Wanneer de speler buiten het speelgebied loopt, zal een waarschuwing op de telefoon afgaan en zal de speler terugkeren.<br />
+**Voorbereiding**: De beheerder is ingelogd.<br />
