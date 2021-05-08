@@ -5,6 +5,17 @@ Jump to:
 [General](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/Usability-Tests#general) - [Agenten](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/Usability-Tests#agenten) - [Boeven](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wiki/Usability-Tests#boeven)
 ## General
 
+## Spelers
+### Melding ontvangen bij verlaten van speelgebied
+**Opdracht**: Loop uit het speelgebied en keer terug.<br />
+**Scenario**: De speler loopt een richting op en na verloop van tijd bevindt deze zich buiten het speelgebied. De telefoon zal gaan trillen en een melding geven. Keer terug naar het speelgebied en de telefoon stopt met trillen en geeft geen melding weer.<br />
+**Voorbereiding**: Speler zit in een spel en bevindt zich in het speelgebied.<br />
+
+### Meespelen met een spel
+**Opdracht**: Log via de android app in met de naam en de ontvangen code.<br />
+**Scenario**: De speler wil meedoen met het spel na het ontvangen van een code. Deze voert de speler in en zal dan als politie/boef mee kunnen spelen.<br />
+**Voorbereiding**: Beheerder heeft een code gestuurd.<br />
+
 ## Agenten
 ### Boeven vinden
 **Opdracht**: Vind een boef.<br />
@@ -18,7 +29,7 @@ Jump to:
 
 ## Boeven
 ### Gearresteerd zijn
-**Opdracht**: Controleer of acties uit te voeren zijn terwijl je gearresteerd bent<br />
+**Opdracht**: Controleer of acties uit te voeren zijn terwijl je gearresteerd bent.<br />
 **Scenario**: Als boef ben je gearresteerd, dit is nu zichtbaar op je scherm. Ook is het niet meer mogelijk om te navigeren naar de pagina “buit stelen”.<br />
 **Voorbereiding**: Zet “Arrested” property op true van de geteste user.<br />
 
@@ -33,6 +44,11 @@ Jump to:
 
 # Website
 ## Beheerder
+### Toegangscodes genereren
+**Opdracht**: Genereer toegangscodes voor politie en boeven.<br />
+**Scenario**: De beheerder wil een spel configureren en spelers codes sturen. Deze worden via de website gegenereerd.<br />
+**Voorbereiding**: Ridderbier heeft een account aangemaakt met een spelcode voor de beheerder om te gebruiken.<br />
+
 ### Buit toevoegen
 **Opdracht**: Voeg buit toe, en bevestig dat deze is toegevoegd.<br />
 **Scenario**: Je bent als beheerder het spel aan het opzetten, en bent de verschillende buit aan het toevoegen aan het spel.<br />
@@ -51,7 +67,7 @@ Jump to:
 ### Spelers buiten speelgebied
 **Opdracht**: Bekijk welke spelers buiten het speelgebied zijn.<br />
 **Scenario**: Je bent als beheerder het spel aan het begeleiden, je wilt kijken welke spelers op dit moment buiten het speelgebied zijn.<br />
-**Voorbereiding**: <br />
+**Voorbereiding**: De beheerder heeft een spel aangemaakt en de spelers doen mee.<br />
 
 ### Speelgebied instellen
 **Opdracht**: Stel het speelgebied in, en bevestig dat deze aangepast is.<br />
