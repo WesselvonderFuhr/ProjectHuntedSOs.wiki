@@ -72,7 +72,7 @@ Jump to:
 ### Speelgebied instellen
 **Opdracht**: Stel het speelgebied in, en bevestig dat deze aangepast is.<br />
 **Scenario**: Je bent als beheerder het spel aan het opzetten, en je bent het speelgebied aan het instellen.<br />
-**Voorbereiding**: <br />
+**Voorbereiding**: De beheerder is ingelogd.<br />
 
 **Opdracht**: Blijf binnen het speelgebied.<br />
 **Scenario**: De speler is ingelogd als boef of politieagent en er is door de spelleider een speelgebied ingesteld.<br />
