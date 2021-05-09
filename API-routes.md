@@ -49,6 +49,15 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 
 **Description**: Spelveld opsturen waar de spelers binnen moeten blijven.
 
+### OutOfBounds
+**URL**: /player/outofbounds
+
+**Method**: GET
+
+**Returns**: [Spelers out of bounds]
+
+**Description**: Inzien welke spelers er buiten het speelgebied zijn.
+
 ### Jail
 **URL**: /jail
 
