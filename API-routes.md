@@ -40,14 +40,21 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 
 **Description**: Game inzien.
 
-### Playfield
+### Playfield (Update)
 **URL**: /game/playfield
 
 **Method**: PUT
 
-**Body**: TODO
+**Body**: {"playfield": [[[{ "latitude": 0, "longitude": 0}]]]}
 
-**Description**: Spelveld opsturen waar de spelers binnen moeten blijven.
+**Description**: Spelveld(en) opsturen waar de spelers binnen moeten blijven. Index 0 van de tweede array laag is de polygon, de andere zijn cutouts.
+
+### Playfield (Read)
+**URL**: /game/playfield
+
+**Method**: GET
+
+**Description**: Spelveld(en) inzien waar de spelers binnen moeten blijven. Index 0 van de tweede array laag is de polygon, de andere zijn cutouts.
 
 ### OutOfBounds
 **URL**: /player/outofbounds
