@@ -45,7 +45,7 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 
 **Method**: PUT
 
-**Body**: {"playfield": [[[{ "latitude": 0, "longitude": 0}]]]}
+**Body**: {"playfield": ```[[[{ "latitude": 0, "longitude": 0}]]]}```
 
 **Description**: Spelveld(en) opsturen waar de spelers binnen moeten blijven. Index 0 van de tweede array laag is de polygon, de andere zijn cutouts.
 
