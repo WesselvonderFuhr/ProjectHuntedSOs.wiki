@@ -71,6 +71,11 @@ Jump to:
 
 ### Speelgebied instellen
 **Opdracht**: Stel het speelgebied in, en bevestig dat deze aangepast is.<br />
-**Scenario**: Je bent als beheerder het spel aan het opzetten, en je bent het speelgebied aan het instellen.<br />
+**Scenario**: Je bent als beheerder het spel aan het opzetten, en je bent het speelgebied aan het instellen. Je wilt niet dat de spelers huizen zien als speelgebied.<br />
 **Voorbereiding**: De beheerder is ingelogd.<br />
+
+### Speelgebied inzien
+**Opdracht**: Bekijk het gemaakte speelgebied<br />
+**Scenario**: Je wilt als beheerder inzien hoe het speelgebied er uit ziet.<br />
+**Voorbereiding**: De beheerder is ingelogd en het speelgebied is ingesteld.<br />
 
