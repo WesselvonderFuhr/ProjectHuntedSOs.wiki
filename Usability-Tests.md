@@ -22,6 +22,11 @@ Jump to:
 **Scenario**: Je bent een agent en je wilt een boef vinden om te vangen. Vind de boef.<br />
 **Voorbereiding**: Voeg een boef toe met een locatie die buiten de vangafstand van de agent zit.<br />
 
+### In beslag genomen buit inzien
+**Opdracht**: Bekijk je in beslag genomen buit.<br />
+**Scenario**: Je bent een agent en je hebt van een boef buit in beslag genomen. Navigeer via het menu naar "Beschermde buit".<br />
+**Voorbereiding**: Je bent ingelogd als agent en hebt buit in beslag genomen.<br />
+
 ### Boeven vangen
 **Opdracht**: Vang een boef.<br />
 **Scenario**: Je bent een agent en je staat naast een boef. Vang de boef met de app.<br />
@@ -42,10 +47,14 @@ Jump to:
 **Opdracht**: Steel een bestaande schat.<br />
 **Scenario**: Je hebt een QR-code van een schat gevonden, en als boef wil je deze stelen om zo het spel uiteindelijk te kunnen winnen.<br />
 **Voorbereiding**: Zet het _id van een bestaande Loot om in een QR-code.<br />
-
 **Opdracht**: Steel een onbestaande schat.<br />
 **Scenario**: Je hebt een QR-code gevonden waarvan je denkt dat het een schat is, en als boef wil je schatten stelen. Je probeert deze te stelen.<br />
 **Voorbereiding**: Zet een onbestaand _id van Loot om in een QR-code.<br />
+
+### Gestolen buit inzien
+**Opdracht**: Bekijk je gestolen buit.<br />
+**Scenario**: Je bent een boef en hebt buit gestolen. Navigeer via het menu naar "Gestolen buit".<br />
+**Voorbereiding**: Je bent ingelogd als boef en hebt buit gestolen.<br />
 
 ### Kaart inzien
 **Opdracht**: Vind het speelveld, de gevangenis en de eigen locatie op de kaart.<br />
