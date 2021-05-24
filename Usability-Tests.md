@@ -44,6 +44,11 @@ Jump to:
 
 # Website
 ## Beheerder
+### Inloggen
+**Opdracht**: Log in op de website<br />
+**Scenario**: Je wilt als beheerder kunnen inloggen op de website zodat je het spel kan configureren.<br />
+**Voorbereiding**: De beheerder hbeef<br />
+
 ### Toegangscodes genereren
 **Opdracht**: Genereer toegangscodes voor politie en boeven.<br />
 **Scenario**: De beheerder wil een spel configureren en spelers codes sturen. Deze worden via de website gegenereerd.<br />
@@ -57,7 +62,6 @@ Jump to:
 **Opdracht**: Voeg buit toe met al bestaande naam, en bevestig dat deze is toegevoegd onder een andere QR code.<br />
 **Scenario**: Je bent als beheerder het spel aan het opzetten, en bent de verschillende buit aan het toevoegen aan het spel.<br />
 **Voorbereiding**: <br />
-
 
 ### Gevangenis instellen
 **Opdracht**: Stel de gevangenis in, en bevestig dat deze aangepast is.<br />
@@ -79,3 +83,22 @@ Jump to:
 **Scenario**: Je wilt als beheerder inzien hoe het speelgebied er uit ziet.<br />
 **Voorbereiding**: De beheerder is ingelogd en het speelgebied is ingesteld.<br />
 
+### Eindtijd instellen
+**Opdracht**: Stel de eindtijd van het spel in<br />
+**Scenario**: Je wilt als beheerder de eindtijd instellen zodat je het spel kan starten.<br />
+**Voorbereiding**: De beheerder is ingelogd.<br />
+
+### Spel starten
+**Opdracht**: Start het spel<br />
+**Scenario**: Je wilt als beheerder het spel starten zodat er gespeeld kan worden.<br />
+**Voorbereiding**: De beheerder is ingelogd en de eindtijd is ingesteld.<br />
+
+### Spel beëindigen
+**Opdracht**: Beëindigen het spel<br />
+**Scenario**: Je wilt als beheerder het spel beëindigen.<br />
+**Voorbereiding**: De beheerder is ingelogd en het spel is begonnen.<br />
+
+### Spel herstarten
+**Opdracht**: Herstarten het spel<br />
+**Scenario**: Je wilt als beheerder het spel herstarten zodat er opnieuw gespeeld kan worden.<br />
+**Voorbereiding**: De beheerder is ingelogd en het spel is beëindigd.<br />
