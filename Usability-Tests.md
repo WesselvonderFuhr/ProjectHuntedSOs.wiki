@@ -27,6 +27,11 @@ Jump to:
 **Scenario**: Je bent een agent en je staat naast een boef. Vang de boef met de app.<br />
 **Voorbereiding**: Voeg een boef toe met een locatie die binnen de vangafstand van de agent zit.<br />
 
+### Kaart inzien
+**Opdracht**: Vind het speelveld, de gevangenis en de eigen locatie op de kaart.<br />
+**Scenario**: Je bent net ingelogd als agent en hebt de kaart open.<br />
+**Voorbereiding**: Voeg een speelveld en een gevangenis toe aan de toebehorende game van de speler.<br />
+
 ## Boeven
 ### Gearresteerd zijn
 **Opdracht**: Controleer of acties uit te voeren zijn terwijl je gearresteerd bent.<br />
@@ -41,6 +46,11 @@ Jump to:
 **Opdracht**: Steel een onbestaande schat.<br />
 **Scenario**: Je hebt een QR-code gevonden waarvan je denkt dat het een schat is, en als boef wil je schatten stelen. Je probeert deze te stelen.<br />
 **Voorbereiding**: Zet een onbestaand _id van Loot om in een QR-code.<br />
+
+### Kaart inzien
+**Opdracht**: Vind het speelveld, de gevangenis en de eigen locatie op de kaart.<br />
+**Scenario**: Je bent net ingelogd als boef en hebt de kaart open.<br />
+**Voorbereiding**: Voeg een speelveld en een gevangenis toe aan de toebehorende game van de speler.<br />
 
 # Website
 ## Beheerder
