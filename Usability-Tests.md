@@ -66,7 +66,12 @@ Jump to:
 ### Inloggen
 **Opdracht**: Log in op de website<br />
 **Scenario**: Je wilt als beheerder kunnen inloggen op de website zodat je het spel kan configureren.<br />
-**Voorbereiding**: De beheerder hbeef<br />
+**Voorbereiding**: De beheerder heeft inloggegevens<br />
+
+### Uitleg
+**Opdracht**: Klink in het menu links op "uitleg".<br />
+**Scenario**: Er is iets onduidelijk voor de beheerder wat in de uitleg terug te vinden is.<br />
+**Voorbereiding**: De beheerder is ingelogd.<br />
 
 ### Toegangscodes genereren
 **Opdracht**: Genereer toegangscodes voor politie en boeven.<br />
