@@ -16,6 +16,11 @@ Jump to:
 **Scenario**: De speler wil meedoen met het spel na het ontvangen van een code. Deze voert de speler in en zal dan als politie/boef mee kunnen spelen.<br />
 **Voorbereiding**: Beheerder heeft een code gestuurd.<br />
 
+### Help info zien
+**Opdracht**: Ga naar het hulpscherm<br />
+**Scenario**: Als speler is er iets onduidelijks waar die info over wil inzien.<br />
+**Voorbereiding**: De speler is ingelogd.<br />
+
 ## Agenten
 ### Boeven vinden
 **Opdracht**: Vind een boef.<br />
