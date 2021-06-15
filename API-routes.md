@@ -214,13 +214,15 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 
 **Description**: Gevangenis waar de speler start en terugkeert.
 
-### Message
+## Message
+### GET all messages
 **URL**: /message
 
 **Method**: GET
 
 **Description**: Gets all messages from game.
 
+### POST messages
 **URL**: /
 
 **Method**: POST
