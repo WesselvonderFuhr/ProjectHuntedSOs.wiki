@@ -223,7 +223,7 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 **Description**: Gets all messages from game.
 
 ### POST messages
-**URL**: /
+**URL**: /message
 
 **Method**: POST
 
