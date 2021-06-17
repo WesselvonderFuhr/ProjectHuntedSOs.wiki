@@ -21,6 +21,16 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
     "name": "Karel"
 }```
 
+### Change Password
+**URL**: /owner/changePassword
+
+**Method**: PUT
+
+**Body**: ```{ 
+    new_password: "wachtwoord",
+    verify_new_password: "wachtwoord"
+}```
+
 **Description**: Game toevoegen.
 
 ## Administrator
