@@ -13,7 +13,7 @@ Jump to: [Administrator](https://github.com/WesselvonderFuhr/ProjectHuntedSOs/wi
 **Description**: Alle games inzien.
 
 ### Game (Create)
-**URL**: /game
+**URL**: /game?password=wachtwoord
 
 **Method**: POST
 
