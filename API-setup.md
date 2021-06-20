@@ -1,4 +1,4 @@
-# http://apihuntedsos.herokuapp.com/
+# https://apihuntedsos.herokuapp.com/
 
 ### https://www.npmjs.com/package/geolib  
 ^^Hier kunnen nog wat handige geolib functies staan zoals GetClosestDistance en die ene waarbij je kompas richting enzo krijgt. Is super vet allemaal
